@@ -26,6 +26,33 @@
         <artifactId>maven-surefire-plugin</artifactId>
         <version>3.5.2</version>
       </plugin>
+
+    <plugin>
+        <groupId>org.pitest</groupId>
+        <artifactId>pitest-maven</artifactId>
+        <version>1.25.7</version>
+        <dependencies>
+          <dependency>
+            <groupId>org.pitest</groupId>
+            <artifactId>pitest-junit5-plugin</artifactId>
+            <version>1.2.3</version>
+          </dependency>
+        </dependencies>
+        <configuration>
+          <!-- Mutate only the solution, never the tests -->
+          <targetClasses>
+            <param>Solution</param>
+          </targetClasses>
+          <targetTests>
+            <param>SolutionTest</param>
+          </targetTests>
+          <outputFormats>
+            <param>XML</param>
+            <param>HTML</param>
+          </outputFormats>
+        </configuration>
+      </plugin>
+   
     </plugins>
   </build>
 </project>
