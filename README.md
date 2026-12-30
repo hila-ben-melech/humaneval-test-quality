@@ -15,6 +15,7 @@ All results are written to `results/`. `task_id` is the id from the dataset, e.g
 | File | Columns |
 |---|---|
 | `mutation.csv` | `task_id, killed, total, score, status` |
+| `mutants_<id>.csv` | `task_id, line, description, status, detected` (every mutant of one problem) |
 | `coverage.csv` | `task_id, line_covered, line_total, branch_covered, branch_total, status` |
 | `inputs.csv` | `task_id, category, count` |
 | `results.csv` | combined summary, one row per problem |

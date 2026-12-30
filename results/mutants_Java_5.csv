@@ -1,0 +1,7 @@
+task_id,line,description,status,detected
+Java/5,18,"changed conditional boundary",KILLED,true
+Java/5,18,"Replaced integer subtraction with addition",KILLED,true
+Java/5,23,"Replaced integer subtraction with addition",KILLED,true
+Java/5,14,"negated conditional",KILLED,true
+Java/5,18,"negated conditional",KILLED,true
+Java/5,25,"replaced return value with Collections.emptyList for Solution::intersperse",KILLED,true
