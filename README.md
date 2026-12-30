@@ -18,3 +18,10 @@ All results are written to `results/`. `task_id` is the id from the dataset, e.g
 | `coverage.csv` | `task_id, line_covered, line_total, branch_covered, branch_total, status` |
 | `inputs.csv` | `task_id, category, count` |
 | `results.csv` | combined summary, one row per problem |
+
+
+## Conventions
+
+- Generated projects are stored in `generated/Java_5`, with the same layout as `example/`.
+- `example/pom.xml` is the template for all generated projects (JUnit, PIT, JaCoCo).
+- Each check returns its rows, and `App` writes them to `results/<check name>.csv`.
